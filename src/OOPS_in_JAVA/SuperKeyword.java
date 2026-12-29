@@ -17,7 +17,7 @@ package OOPS_in_JAVA;
 
 
         Child() {
-            super();
+            super(); // call the parent class constructor
             System.out.println("Child Constructor");
         }
 
@@ -35,7 +35,7 @@ package OOPS_in_JAVA;
 public class SuperKeyword {
         public static void main(String[] args) {
             Child obj = new Child();
-            obj.display2();
+//            obj.display2();
 
     }
 }
