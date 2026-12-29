@@ -1,14 +1,14 @@
 package OOPS_in_JAVA;
 
-class Student {
+
+public class Statickeyword {
+  static class Student {
 
     String name;
     int age;
 
     static String college = "RGPV";
 }
-
-public class Statickeyword {
 
 
     public class Main {
